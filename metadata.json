@@ -1,0 +1,10 @@
+{
+  "name": "EcoVision",
+  "description": "An AI-powered computer vision system to identify waste and classify it into correct segregation categories.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
